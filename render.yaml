@@ -10,6 +10,6 @@ services:
       - key: CLOUDFLARE_D1_DATABASE_ID
         value: 585eb6da-c84b-4a60-8b71-9a59acec01c8
       - key: CLOUDFLARE_D1_DATABASE_NAME
-        value: onlineshoppingmanagement
+        value: onlinefoodordering
       - key: CLOUDFLARE_API_TOKEN
         sync: false

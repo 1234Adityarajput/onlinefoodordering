@@ -1,5 +1,5 @@
 -- Cloudflare D1 (SQLite) Schema and Seed Data
--- Converted from foodorder.sql for database: onlineshoppingmanagement
+-- Converted from foodorder.sql for database: onlinefoodordering
 
 PRAGMA foreign_keys = ON;
 
